@@ -5,5 +5,8 @@ public class function {
         Function<Integer, Integer> square = (n) -> n * n;
         System.out.println(square.apply(5)); // 25
         System.out.println(square.apply(10)); // 100
+
+
+        
     }
 }
